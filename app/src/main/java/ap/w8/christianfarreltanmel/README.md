@@ -1,0 +1,1 @@
+I chose an interface for Payable because both Employee and Invoice classes needed a calculation method, but they do not quite relate to each other so I just made a "Payable" interface then override it to specify the calculation needed in each subclasses.
